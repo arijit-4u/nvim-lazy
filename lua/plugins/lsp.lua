@@ -14,6 +14,7 @@ local servers = {
 	html = {},
 	cssls = {},
 	jsonls = {},
+	emmet_ls = {},
 }
 
 -- We use a stack of three plugins:
