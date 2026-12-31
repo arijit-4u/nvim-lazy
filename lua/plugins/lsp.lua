@@ -3,7 +3,7 @@ local servers = {
 	lua_ls = {
 		settings = {
 			Lua = {
-				diagnostics = { globals = { "vim" } },
+				diagnostics = { globals = { "vim", "Snacks" } },
 				runtime = { version = "LuaJIT" },
 				workspace = { checkThirdParty = false, library = { vim.env.VIMRUNTIME } },
 			},

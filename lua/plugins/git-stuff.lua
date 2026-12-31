@@ -7,7 +7,15 @@ return {
 		"lewis6991/gitsigns.nvim",
 
 		config = function()
-			require("gitsigns").setup({})
+			require("gitsigns").setup({
+				signs = {
+					add = { text = "▎" },
+					change = { text = "▎" },
+					delete = { text = "" },
+					topdelete = { text = "" },
+					changedelete = { text = "▎" },
+				},
+			})
 
 			vim.keymap.set("n", "<leader>gp", "<cmd>Gitsigns preview_hunk<cr>", { desc = "Preview git hunks" })
 
