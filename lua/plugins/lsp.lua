@@ -1,4 +1,5 @@
 local servers = {
+	-- LSPs
 	-- required, can add others later on
 	lua_ls = {
 		settings = {
